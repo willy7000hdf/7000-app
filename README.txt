@@ -1,11 +1,61 @@
-7000 LA HISTORIA DEL FUTURO - Aplicación web V1
+7000 – LA HISTORIA DEL FUTURO
 
-Incluye las 99 preguntas originales de los 4 archivos QCM.
+APLICACIÓN WEB V3.0 – DICIEMBRE 2026
 
-PARA PROBAR: abra index.html en Chrome, Safari o un navegador de escritorio.
+Complemento digital del juego de mesa bíblico 7000.
 
-PARA PUBLICAR: cree un repositorio GitHub nuevo (por ejemplo, 7000-preguntas), suba index.html y active Settings > Pages > Deploy from a branch > main / root. Espere a que GitHub muestre el enlace.
+BANCO DE 1.099 PREGUNTAS BÍBLICAS – RVR1960
 
-IMPORTANTE: esta versión es un complemento del tablero físico, no mueve fichas ni sustituye las reglas. La app funciona sin conexión después de descargar el archivo index.html, pero para abrirla desde un enlace público necesita publicar el sitio.
+Misericordia: 283 preguntas.
 
-Los textos y opciones de las preguntas se conservaron como aparecen en los archivos QCM originales.
+Ley: 275 preguntas.
+
+Gracia: 278 preguntas.
+
+Milenio: 263 preguntas.
+
+Incluye 99 preguntas originales y 1.000 preguntas nuevas.
+
+NIVELES DE DIFICULTAD
+
+Fácil.
+
+Medio.
+
+Difícil.
+
+Mixto.
+
+MODALIDADES
+
+Selección múltiple.
+
+Verdadero o falso.
+
+Completar versículos.
+
+Identificar citas bíblicas.
+
+CARACTERÍSTICAS
+
+Sorteo aleatorio de preguntas.
+
+Selección de una o varias dispensaciones.
+
+Control de preguntas repetidas y similares.
+
+Referencias bíblicas.
+
+Contador de aciertos.
+
+Compatible con computadores, Android y iPhone.
+
+No requiere instalar aplicaciones.
+
+ACCESO A LA APLICACIÓN
+
+https://willy7000hdf.github.io/7000-app/
+
+Esta aplicación complementa el juego de mesa físico y conserva su enfoque dispensacional y profético.
+
+¡RECORRE LA HISTORIA BÍBLICA JUGANDO!
